@@ -1,0 +1,96 @@
+# Compiled class files
+*.class
+bin/
+build/
+
+# Log files
+*.log
+output.log
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Ant
+dist/
+lib/
+
+# Eclipse
+.classpath
+.project
+.settings/
+*.launch
+.metadata
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Mac OS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~.nib
+*.orig
+
+# Java specific
+hs_err_pid*
+replay_pid*
+
+# JUnit
+junit*.properties
+
+# Virtual machine crash logs
+hs_err_pid*.log
+
+# Excel temporary files (for dataset folder)
+~$*.xlsx
+~$*.xls
+
